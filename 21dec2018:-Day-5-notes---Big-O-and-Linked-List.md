@@ -46,3 +46,35 @@ let people = {
 people.cathy
 
 //as opposed to cycling thru entire array
+```
+### Linked List
+* [video](link)
+* can be stored randomly as opposed to an array that needs to be stored in sequence
+* single links to the next
+* double links to the next and the previoous
+
+```
+const util = require ('util')
+
+class Node {
+ constructor(value) {
+  this.value = value;
+  this.next = null;
+ }
+}
+
+class LinkedList {
+ constructor() {
+  this.head = null;
+ }
+ add(value) {
+  let node = new Node(value);
+  if
+//more follows
+
+traverse a linked list?  always the below
+let current = this.head;
+while(current.next){
+ current = current.next;
+//more from video
+```
