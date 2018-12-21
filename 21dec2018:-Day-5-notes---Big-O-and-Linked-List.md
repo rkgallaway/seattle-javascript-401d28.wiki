@@ -71,6 +71,7 @@ class LinkedList {
   let node = new Node(value);
   if
 //more follows
+```
 
 traverse a linked list?  always the below
 let current = this.head;
