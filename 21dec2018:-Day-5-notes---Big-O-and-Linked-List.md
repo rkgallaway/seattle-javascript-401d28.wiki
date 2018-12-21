@@ -20,7 +20,7 @@ for( let i = 0; i<9; i++ ) {
 this is constant so O(1) -constant time 
 
 the following:
-'''
+```
 function doTheThing(n) {
   for (let i = 1; i <n; i++) {
     console.log(i);
