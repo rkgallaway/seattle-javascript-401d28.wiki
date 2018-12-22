@@ -49,7 +49,7 @@ people.cathy
 ```
 ### Linked List
 * [video](link)
-* [nest cam] (https://www.youtube.com/watch?v=M4UeeXBJ5nY&list=PLVngfM2hsbi-5O_PFlsIe41qUbzMEzpD1&index=19&t=0s)
+* [nestcam] ( https://www.youtube.com/watch?v=M4UeeXBJ5nY&list=PLVngfM2hsbi-5O_PFlsIe41qUbzMEzpD1&index=19&t=0s )
 * can be stored randomly as opposed to an array that needs to be stored in sequence
 * single links to the next
 * double links to the next and the previoous
