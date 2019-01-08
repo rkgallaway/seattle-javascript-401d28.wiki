@@ -33,6 +33,6 @@ query: {--} /foo?id=1&....
 * dynamically call function / action
 * middelware - a way to run other stuff before running your stuff
 * every express route can take next `(req,res,next)`
-* cor explanation:  `app.use(doTheThing);`
+* cors explanation:  `app.use(doTheThing);`
 
   
