@@ -54,6 +54,7 @@ global.rootDirectory = __dirname;
 '''
 
 ```
+```
 import React from 'react';
 import renderer from 'react-test-renderer';
 
