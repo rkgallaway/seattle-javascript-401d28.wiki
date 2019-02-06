@@ -36,3 +36,95 @@
     "webpack-dev-server": "^1.16.2"
   }
 ```
+#### original submission was made last week when readings were out of order... and this made absolutely no sense. making a bit more sense now everything below is new:
+### Reading notes:
+### redux principle #1:
+* One application STATE OBJECT managed by ONE STORE
+### redux principle #2:
+* The only way to change the state is to emit an action, an object describing what happened
+### redux principle #3:
+* To specify how the state tree is transformed by actions, you write pure reducers
+## Redux is a predictable state container for JavaScript apps
+* assists with state management
+* redux like tossing state up into the air and knowing that it can be pulled in when needed (kindof)
+* bank / cahier / vault analogy
+  * Bank vault = redux store
+  * state = money
+  * 'Have a single source of truth: The state of your whole application is stored in an object tree within a single Redux store.'
+* only way to change state is with an action
+#### create store:
+```
+import { createStore } from "redux"; //an import from the redux library
+const store = createStore();  // an incomplete solution - for now.
+```
+#### redux exports a function
+```
+export default (state) => {
+  return state
+}
+```
+### testing:
+* not really understanding, will need explanation and practice...
+#### example a:
+```
+describe('>>>H O M E --- Shallow Render REACT COMPONENTS',()=>{
+    let wrapper
+     const output = 10
+
+    beforeEach(()=>{
+        wrapper = shallow(<Home output={output}/>)
+        
+    })
+
+    it('+++ render the DUMB component', () => {
+       expect(wrapper.length).toEqual(1)
+    });
+      
+    it('+++ contains output', () => {
+        expect(wrapper.find('input[placeholder="Output"]').prop('value')).toEqual(output)
+    });
+    
+});
+```
+#### example b:
+```
+//*******************************************************************************************************
+describe('>>>H O M E --- REACT-REDUX (Mount + wrapping in <Provider>)',()=>{
+    const initialState = {output:10}
+    const mockStore = configureStore()
+    let store,wrapper
+
+    beforeEach(()=>{
+        store = mockStore(initialState)
+        wrapper = mount( <Provider store={store}><ConnectedHome /></Provider> )
+    })
+
+
+    it('+++ render the connected(SMART) component', () => {
+       expect(wrapper.find(ConnectedHome).length).toEqual(1)
+    });
+
+    it('+++ check Prop matches with initialState', () => {
+       expect(wrapper.find(Home).prop('output')).toEqual(initialState.output)
+    });
+
+    it('+++ check action on dispatching ', () => {
+        let action
+        store.dispatch(addInputs(500))
+        store.dispatch(subtractInputs(100))
+        action = store.getActions()
+        expect(action[0].type).toBe("ADD_INPUTS")
+        expect(action[1].type).toBe("SUBTRACT_INPUTS")
+    });
+
+});
+```
+#### snapshot:
+// Snapshot for Home React Component
+describe('>>>H O M E --- Snapshot',()=>{
+    it('+++capturing Snapshot of Home', () => {
+        const renderedValue =  renderer.create(<Home output={10}/>).toJSON()
+        expect(renderedValue).toMatchSnapshot();
+    });
+});
+```
