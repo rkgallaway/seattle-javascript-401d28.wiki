@@ -12,3 +12,5 @@
 * [ember](https://www.emberjs.com/)
 * [knockout](https://knockoutjs.com/)
 * [laravel (php)](https://stackify.com/php-frameworks-development/#post-21345-_1wuafqadv8v)
+### Lecture Notes:
+* [lecture notes](https://github.com/rkgallaway/seattle-javascript-401d28/wiki/class-43-notes:--UI-Frameworks,-Feb-20,-2019)
